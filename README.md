@@ -459,6 +459,26 @@ To achieve a well-defined scope, I have chosen to include publications on fuzzin
 
 ### ACM Conference on Computer and Communications Security (ACM CCS)
 
+<details><summary>2026 (15 papers)</summary>
+
+- [ACOFuzz: Memory-Error-Sensitive Fuzzing Driven by Address-Computation-Operand-Aware Feedback Mechanism, 2026](https://doi.org/10.1145/3830454.3832706)
+- [Automatic, Expressive, and Scalable Fuzzing with Stitching, 2026](https://doi.org/10.1145/3830454.3846663)
+- [FeatureFuzz: Treating Bug-prone Features as Core Primitives for Compiler Fuzzing, 2026](https://doi.org/10.1145/3830454.3832578)
+- [From Binary to Bug: Generation-Based Fuzzing for macOS MIG Services via Constraint Recovery, 2026](https://doi.org/10.1145/3830454.3846652)
+- [From Documentation to Zero-day Vulnerabilities: LLM-Driven Fuzzing of JavaScript Engines in PDF Readers, 2026](https://doi.org/10.1145/3830454.3832609)
+- [Implementation Bugs as Attacks: Adversarial Neuron Fuzzing and Supply-Chain Backdoors, 2026](https://doi.org/10.1145/3830454.3832573)
+- [PBFuzz: Agentic Directed Fuzzing for PoV Generation, 2026](https://doi.org/10.1145/3830454.3832663)
+- [PHPBench: Automated Generation of Verifiable and Hierarchical Benchmarks for PHP Web Fuzzing, 2026](https://doi.org/10.1145/3830454.3832672)
+- [RESTGuardian: Automated Black-Box Fuzzing for RESTful API via Efficient Dependency Inference and Deep Vulnerability Detection, 2026](https://doi.org/10.1145/3830454.3846625)
+- [RustGo: Fairly Directed Greybox Fuzzing for Enforcing Rust Memory Safety, 2026](https://doi.org/10.1145/3830454.3832621)
+- [SPFUZZ: Validating Secretly Patched Vulnerabilities by Patch Guided Fuzzing, 2026](https://doi.org/10.1145/3830454.3846746)
+- [SteamFuzz: Boosting Firmware Fuzzing via Automatic Message Window Inference, 2026](https://doi.org/10.1145/3830454.3846527)
+- [TANTRUM: Breaking the Heap Sandbox in JavaScript Engines via Protection Domain Fuzzing, 2026](https://doi.org/10.1145/3830454.3832647)
+- [TriChord: Extension-Oriented Browser Fuzzing for Chromium, 2026](https://doi.org/10.1145/3830454.3846622)
+- [VUnitFuzz: Decoupling PHP Sink Verification from Monolithic Execution for Taint-Style Vulnerability Detection, 2026](https://doi.org/10.1145/3830454.3846756)
+
+</details>
+
 <details><summary>2025 (11 papers)</summary>
 
 - [A Qualitative Analysis of Fuzzer Usability and Challenges, 2025](https://dl.acm.org/doi/10.1145/3719027.3765055)
