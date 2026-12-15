@@ -742,6 +742,11 @@ A curated collection of open-source fuzzing tools, grouped by their primary test
 - [Squirrel](https://github.com/s3team/Squirrel) - A fuzzer for database management systems (DBMSs).
 
 
+## Related Lists
+
+- [Awesome Security Agent Harnesses](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses) - A list of open-source security agent harnesses, with sections on LLM-driven fuzzing and vulnerability discovery and on the DARPA AIxCC cyber reasoning systems.
+
+
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
